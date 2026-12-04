@@ -1,0 +1,202 @@
+\documentclass[10pt,letterpaper]{article}
+
+% ---------- Packages ----------
+\usepackage[
+    top=0.55in,
+    bottom=0.55in,
+    left=0.65in,
+    right=0.65in
+]{geometry}
+
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{fontawesome5}
+\usepackage{lmodern}
+
+% Hyperlinks - Blue clickable links
+\usepackage[
+    colorlinks=true,
+    urlcolor=blue,
+    linkcolor=blue
+]{hyperref}
+
+% ---------- General Settings ----------
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+% Black Theme
+\definecolor{mainblue}{RGB}{0,0,0}
+
+% ---------- Section Formatting ----------
+\titleformat{\section}
+  {\large\bfseries\color{mainblue}}
+  {}
+  {0em}
+  {}
+  [\titlerule]
+
+\titlespacing{\section}{0pt}{8pt}{4pt}
+
+% ---------- Custom Commands ----------
+\newcommand{\resumeItem}[1]{
+    \item \small{#1}
+}
+
+\newcommand{\resumeSubheading}[4]{
+    \vspace{2pt}
+    \textbf{#1} \hfill \textbf{\small #2}\\
+    \textit{\small #3} \hfill \textit{\small #4}
+    \vspace{2pt}
+}
+
+\newcommand{\resumeProject}[2]{
+    \vspace{2pt}
+    \textbf{#1} \hfill \textit{\small #2}
+}
+
+\setlist[itemize]{
+    leftmargin=1.2em,
+    itemsep=1pt,
+    topsep=2pt,
+    parsep=0pt
+}
+
+% ---------- Document ----------
+\begin{document}
+
+% ---------- Header ----------
+\begin{flushleft}
+
+    {\Huge \textbf{\color{mainblue} RITHIN KRISHNA V}} \\[10pt]
+
+    \small
+
+    \href{mailto:rithinkrishnav.it@gmail.com}
+    {rithinkrishnav.it@gmail.com}
+    \quad | \quad
+    +91 9778396260
+    \quad | \quad
+    Palakkad, Kerala
+
+    \\[2pt]
+
+    \href{https://github.com/rithinkrishnavit-cloud}
+    {github.com/rithinkrishnavit-cloud}
+    \quad | \quad
+    \href{https://www.linkedin.com/in/rithin-krishna-v-302447419/}
+    {linkedin.com/in/rithin-krishna-v-302447419}
+    \quad | \quad
+    \href{https://portfolio-backend-1gkj-frontend.vercel.app/}
+    {Portfolio}
+
+\end{flushleft}
+
+% ---------- Summary ----------
+\section{SUMMARY}
+\vspace{5pt}
+
+\small
+Motivated and enthusiastic Computer Science graduate and aspiring Python Full Stack Developer with hands-on knowledge of Python, Django, HTML, CSS, JavaScript, Bootstrap, and PostgreSQL. Experienced in developing web applications with a strong interest in backend development and problem-solving. Passionate about writing clean, maintainable code and continuously improving technical skills. Seeking an entry-level software development opportunity to contribute to real-world projects and grow as a full-stack developer.
+
+% ---------- Technical Skills ----------
+\vspace{5pt}
+\section{TECHNICAL SKILLS}
+
+\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
+
+Programming Languages & Python, JavaScript, HTML5, CSS3 \\[3pt]
+
+Frameworks \& Runtime & Django, Bootstrap, Node.js \\[3pt]
+
+Database & PostgreSQL, SQLite \\[3pt]
+
+Tools \& Technologies & Git, GitHub, Postman \\[3pt]
+
+Development Tools & Visual Studio Code \\[3pt]
+
+Core Concepts & CRUD Operations, Authentication Systems, DRF(REST API), JWT, Exception Handling, File Handling
+
+\end{tabularx}
+
+% ---------- Projects ----------
+\vspace{5pt}
+\section{PROJECTS}
+
+% Fake Job Detector
+\resumeProject{Fake Job Detector}{07-04-2025}
+
+
+\begin{itemize}
+
+    \resumeItem{Developed a web-based Fake Job Detector application using Django and a pre-trained Machine Learning model to identify potentially fraudulent job postings.}
+
+    \resumeItem{Implemented text-based classification by analyzing linguistic patterns, suspicious keywords, and fraud indicators to classify job postings as Real or Fake.}
+
+    \resumeItem{Integrated the Adzuna Job Search API to fetch and display relevant job opportunities, helping users compare job listings and identify legitimate vacancies.}
+
+    \resumeItem{\textbf{Technologies Used:} Python, Django, Machine Learning, HTML, CSS, JavaScript, Adzuna API}
+
+\end{itemize}
+
+% Spice Garden
+\resumeProject{Spice Garden}{28-05-2026}
+
+\begin{itemize}
+
+    \resumeItem{Developed a restaurant chatbot that helps customers get quick answers to common queries related to the menu, opening hours, location, bookings, cancellations, and complaints.}
+
+    \resumeItem{Built a simple chat interface that allows users to send messages and receive friendly, restaurant-related responses based on their queries.}
+
+    \resumeItem{Implemented a Machine Learning-based intent classification system to understand user messages and select the appropriate response category.}
+
+    \resumeItem{\textbf{Technologies Used:} Python, Django, HTML, JavaScript, Scikit-learn, TF-IDF, Random Forest, SQLite}
+
+\end{itemize}
+
+% ---------- Education ----------
+\vspace{5pt}
+\section{EDUCATION}
+
+\resumeSubheading
+{Sadanam Kumaran College, Pathiripala, Palakkad}
+{Aug 2023 -- Apr 2026}
+{Bachelor of Science in Computer Science}
+{CGPA: 6.1/10}
+
+\begin{itemize}
+    \resumeItem{Add-on Course: \textbf{Artificial Intelligence \& Data Science (AI \& DS)}}
+\end{itemize}
+
+% ---------- Certifications ----------
+\vspace{5pt}
+\section{CERTIFICATIONS \& TRAINING}
+
+\begin{itemize}
+
+    \resumeItem{5-Day Workshop on Machine Learning -- E-Cell, IIT Delhi, June 2024.}
+
+    \resumeItem{3-Day Workshop -- Conducted by MakeIntern at IIT Hyderabad, collaborating on three intensive case studies.}
+
+    \resumeItem{MakeIntern IIT Hyderabad Assessment}
+
+    \resumeItem{Industry Visit -- Covered Software Development Life Cycle (SDLC), Python, and AI/ML Technologies, November 2025.}
+
+\end{itemize}
+
+% ---------- Additional Information ----------
+\vspace{5pt}
+\section{ADDITIONAL INFORMATION}
+
+\begin{itemize}
+
+    \resumeItem{\textbf{Soft Skills:} Problem Solving, Teamwork, Time Management, Leadership, Effective Communication}
+
+    \resumeItem{\textbf{Interests:} Full Stack Web Development, Backend Development, Python Programming, Frontend Designing}
+
+\end{itemize}
+
+\end{document}
